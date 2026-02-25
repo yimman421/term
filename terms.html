@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>서비스 이용약관 | ROAD-I</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary:       #0A5C4A;
+      --primary-mid:   #117A62;
+      --accent:        #27C79A;
+      --text:          #111827;
+      --text-muted:    #6B7280;
+      --border:        #E5E7EB;
+      --bg:            #F9FAFB;
+      --white:         #FFFFFF;
+      --warn-bg:       #FFFBEB;
+      --warn-border:   #FCD34D;
+      --warn-text:     #92400E;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+    }
+
+    /* ══════════════ HEADER ══════════════ */
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .header-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 32px 52px;
+      position: relative;
+      z-index: 1;
+    }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: .5px;
+      margin-bottom: 20px;
+    }
+    .header-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    header h1 span { color: var(--accent); }
+    .header-meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      opacity: .7;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      right: -80px; top: -80px;
+      width: 360px; height: 360px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.04);
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      right: 60px; bottom: -120px;
+      width: 240px; height: 240px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.03);
+    }
+
+    /* ══════════════ TOC ══════════════ */
+    .toc-wrap {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .toc-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px 32px;
+    }
+    .toc-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .toc-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+    }
+    .toc-list a {
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 12px;
+      transition: all .15s;
+    }
+    .toc-list a:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* ══════════════ MAIN ══════════════ */
+    .main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 32px 80px;
+    }
+
+    /* ══════════════ SUMMARY CARD ══════════════ */
+    .summary-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .summary-card-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--primary);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .summary-item {
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .summary-item-label {
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 2px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+
+    /* ══════════════ SECTION ══════════════ */
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      background: var(--white);
+    }
+    .section-num {
+      width: 30px; height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .section-title { font-size: 16px; font-weight: 700; }
+    .section-body { padding: 24px; font-size: 14px; line-height: 1.8; }
+
+    /* ══════════════ LIST ══════════════ */
+    .policy-list {
+      list-style: none;
+      font-size: 14px;
+    }
+    .policy-list li {
+      padding: 9px 0 9px 22px;
+      position: relative;
+      border-bottom: 1px solid var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .policy-list li:last-child { border-bottom: none; }
+    .policy-list li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 11px;
+      top: 11px;
+    }
+
+    /* ══════════════ CALLOUT ══════════════ */
+    .callout {
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 16px 0;
+      display: flex;
+      gap: 10px;
+    }
+    .callout-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+    .callout.green  { background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
+    .callout.yellow { background: var(--warn-bg); color: var(--warn-text); border: 1px solid var(--warn-border); }
+    .callout.blue   { background: #EFF6FF; color: #1E40AF; border: 1px solid #BFDBFE; }
+
+    /* ══════════════ TABLE ══════════════ */
+    .table-wrap { overflow-x: auto; margin: 0 -24px; padding: 0 24px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 420px; }
+    thead tr { background: var(--bg); }
+    th {
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* ══════════════ CONTACT ══════════════ */
+    .contact-section {
+      background: var(--primary);
+      border-radius: 12px;
+      padding: 36px 32px;
+      color: #fff;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .contact-section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+    .contact-section p { opacity: .75; font-size: 14px; margin-bottom: 20px; }
+    .contact-email {
+      display: inline-block;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 8px;
+      padding: 12px 24px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: background .15s;
+    }
+    .contact-email:hover { background: rgba(255,255,255,.18); }
+    .contact-sub { margin-top: 18px; font-size: 12px; opacity: .5; }
+
+    /* ══════════════ FOOTER ══════════════ */
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    strong { font-weight: 600; }
+    .text-muted { color: var(--text-muted); font-size: 12px; }
+    .mt-12 { margin-top: 12px; }
+    .mt-16 { margin-top: 16px; }
+    p + p { margin-top: 10px; }
+
+    @media (max-width: 600px) {
+      .header-inner { padding: 40px 20px 36px; }
+      .toc-inner, .main { padding-left: 20px; padding-right: 20px; }
+      .section-body { padding: 18px 16px; }
+      .summary-grid { grid-template-columns: 1fr 1fr; }
+      .contact-section { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="header-inner">
+    <div class="header-badge">ROAD-I 서비스 이용약관</div>
+    <h1>투명하고 공정한<br><span>서비스 이용 규칙</span></h1>
+    <div class="header-meta">
+      <span>📅 시행일: 2025년 3월 1일</span>
+      <span>✏️ 최종 수정: 2025년 3월 1일</span>
+      <span>👤 운영자: 임지환</span>
+    </div>
+  </div>
+</header>
+
+<!-- ══ TOC ══ -->
+<div class="toc-wrap">
+  <div class="toc-inner">
+    <div class="toc-label">목차</div>
+    <ul class="toc-list">
+      <li><a href="#s1">1. 목적</a></li>
+      <li><a href="#s2">2. 정의</a></li>
+      <li><a href="#s3">3. 약관의 효력</a></li>
+      <li><a href="#s4">4. 서비스 내용</a></li>
+      <li><a href="#s5">5. 이용 자격</a></li>
+      <li><a href="#s6">6. 회원 의무</a></li>
+      <li><a href="#s7">7. 금지 행위</a></li>
+      <li><a href="#s8">8. 서비스 중단</a></li>
+      <li><a href="#s9">9. 책임 제한</a></li>
+      <li><a href="#s10">10. 분쟁 해결</a></li>
+      <li><a href="#s11">11. 문의</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<div class="main">
+
+  <!-- 요약 카드 -->
+  <div class="summary-card">
+    <div class="summary-card-title">📋 한눈에 보기</div>
+    <div style="font-size:14px; color:var(--text-muted);">
+      ROAD-I는 <strong>실시간 위치 공유 및 길찾기</strong> 서비스입니다. 핵심 이용 조건을 확인하세요.
+    </div>
+    <div class="summary-grid">
+      <div class="summary-item">
+        <div class="summary-item-label">이용 연령</div>
+        만 13세 이상
+      </div>
+      <div class="summary-item">
+        <div class="summary-item-label">서비스</div>
+        위치공유·길찾기·상점연결
+      </div>
+      <div class="summary-item">
+        <div class="summary-item-label">광고·판매</div>
+        없음
+      </div>
+      <div class="summary-item">
+        <div class="summary-item-label">분쟁 관할</div>
+        대한민국 법원
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 1. 목적 ── -->
+  <div class="section" id="s1">
+    <div class="section-head">
+      <div class="section-num">1</div>
+      <div class="section-title">목적</div>
+    </div>
+    <div class="section-body">
+      <p>
+        본 약관은 임지환(이하 "운영자")이 운영하는 <strong>ROAD-I</strong>(이하 "서비스")의
+        이용 조건, 절차, 운영자와 이용자의 권리·의무 및 책임 사항을 규정함을 목적으로 합니다.
+      </p>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>본 서비스는 <strong>만 13세 이상</strong>만 이용 가능합니다.
+        만 13세 미만은 보호자의 동의 없이 서비스를 이용할 수 없습니다.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 2. 정의 ── -->
+  <div class="section" id="s2">
+    <div class="section-head">
+      <div class="section-num">2</div>
+      <div class="section-title">용어 정의</div>
+    </div>
+    <div class="section-body">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>용어</th><th>정의</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>서비스</strong></td>
+              <td>ROAD-I 앱을 통해 운영자가 제공하는 위치 공유, 길찾기, 상점 연결 등 모든 기능</td>
+            </tr>
+            <tr>
+              <td><strong>이용자</strong></td>
+              <td>본 약관에 동의하고 서비스를 이용하는 모든 사람</td>
+            </tr>
+            <tr>
+              <td><strong>회원</strong></td>
+              <td>계정을 등록하고 로그인한 이용자</td>
+            </tr>
+            <tr>
+              <td><strong>관리자(Organizer)</strong></td>
+              <td>가족 그룹을 생성하고 위치를 조회하는 역할</td>
+            </tr>
+            <tr>
+              <td><strong>가족원(Member)</strong></td>
+              <td>그룹에 참여해 위치를 공유하는 역할</td>
+            </tr>
+            <tr>
+              <td><strong>샵(Shop)</strong></td>
+              <td>서비스 내에 등록된 상점·업체</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 3. 약관의 효력 ── -->
+  <div class="section" id="s3">
+    <div class="section-head">
+      <div class="section-num">3</div>
+      <div class="section-title">약관의 효력 및 변경</div>
+    </div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>본 약관은 서비스 화면 게시 또는 앱 내 공지로 효력이 발생합니다.</li>
+        <li>운영자는 필요 시 관련 법령 범위 내에서 약관을 변경할 수 있습니다.</li>
+        <li>약관 변경 시 <strong>변경일 7일 전</strong>에 앱 내 공지합니다.
+            중요 내용 변경 시 <strong>30일 전</strong> 사전 안내합니다.</li>
+        <li>변경된 약관에 동의하지 않으면 서비스 이용을 중단하고 탈퇴할 수 있습니다.</li>
+        <li>변경 공지 후 계속 서비스를 이용하면 변경 약관에 동의한 것으로 봅니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ── 4. 서비스 내용 ── -->
+  <div class="section" id="s4">
+    <div class="section-head">
+      <div class="section-num">4</div>
+      <div class="section-title">서비스 내용</div>
+    </div>
+    <div class="section-body">
+      <p>운영자는 다음 서비스를 제공합니다.</p>
+      <ul class="policy-list mt-12">
+        <li><strong>실시간 위치 공유</strong> — 가족 또는 그룹 구성원 간 GPS 위치 공유</li>
+        <li><strong>가족 그룹 관리</strong> — 초대코드 기반 가족 연결, 위치 공유 ON/OFF</li>
+        <li><strong>임시 그룹(모임)</strong> — 특정 목적의 단기 그룹 생성 및 채팅</li>
+        <li><strong>길찾기</strong> — 네이버맵 API 및 OSRM 기반 경로 안내</li>
+        <li><strong>상점(샵) 연결</strong> — 위치 기반 상점 탐색 및 홍보 메시지 수신</li>
+        <li><strong>개인 장소 관리</strong> — 자주 가는 장소 저장 및 관리</li>
+      </ul>
+      <div class="callout blue mt-16">
+        <span class="callout-icon">ℹ️</span>
+        <span>서비스 내용은 운영자의 판단에 따라 추가·변경·삭제될 수 있으며,
+        중요 변경 시 사전 공지합니다.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 5. 이용 자격 ── -->
+  <div class="section" id="s5">
+    <div class="section-head">
+      <div class="section-num">5</div>
+      <div class="section-title">이용 자격 및 계정</div>
+    </div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>서비스는 <strong>만 13세 이상</strong>이면 누구나 이용 가능합니다.</li>
+        <li>회원 가입은 Google 소셜 로그인으로 진행됩니다.</li>
+        <li>계정은 본인만 사용 가능하며, 타인에게 양도하거나 공유할 수 없습니다.</li>
+        <li>허위 정보로 가입한 경우 서비스 이용이 제한될 수 있습니다.</li>
+        <li>계정 보안(비밀번호 등)은 이용자 본인이 책임집니다.</li>
+        <li>계정 이상 징후 발견 시 즉시 운영자에게 알려야 합니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ── 6. 회원 의무 ── -->
+  <div class="section" id="s6">
+    <div class="section-head">
+      <div class="section-num">6</div>
+      <div class="section-title">이용자의 의무</div>
+    </div>
+    <div class="section-body">
+      <p>이용자는 서비스 이용 시 다음 사항을 준수해야 합니다.</p>
+      <ul class="policy-list mt-12">
+        <li>관계 법령 및 본 약관 준수</li>
+        <li>운영자 또는 제3자의 권리 침해 행위 금지</li>
+        <li>타인의 개인정보(위치 포함) 무단 수집·이용 금지</li>
+        <li>허위 정보 등록 및 사기적 행위 금지</li>
+        <li>서비스 안정적 운영을 방해하는 행위 금지</li>
+        <li>가족 위치 공유 기능은 <strong>상호 동의</strong>를 기반으로 사용</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ── 7. 금지 행위 ── -->
+  <div class="section" id="s7">
+    <div class="section-head">
+      <div class="section-num">7</div>
+      <div class="section-title">금지 행위</div>
+    </div>
+    <div class="section-body">
+      <p>이용자는 다음 행위를 해서는 안 됩니다. 위반 시 서비스 이용이 제한되거나 법적 책임이 발생할 수 있습니다.</p>
+      <ul class="policy-list mt-12">
+        <li>타인의 위치정보를 동의 없이 추적·수집하는 행위</li>
+        <li>서비스 시스템에 무단 접근, 해킹, 악성코드 배포</li>
+        <li>상업적 스팸 메시지 발송 또는 비정상적 대량 요청</li>
+        <li>타인을 사칭하거나 허위 그룹·샵 정보 등록</li>
+        <li>서비스를 이용한 스토킹, 괴롭힘, 명예훼손 행위</li>
+        <li>저작권 등 지식재산권을 침해하는 행위</li>
+        <li>관계 법령을 위반하는 일체의 행위</li>
+      </ul>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>금지 행위 적발 시 사전 통보 없이 계정이 정지·삭제될 수 있으며,
+        피해자에 대한 법적 책임을 질 수 있습니다.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 8. 서비스 중단 ── -->
+  <div class="section" id="s8">
+    <div class="section-head">
+      <div class="section-num">8</div>
+      <div class="section-title">서비스 중단 및 변경</div>
+    </div>
+    <div class="section-body">
+      <p>운영자는 다음의 경우 서비스를 일시적으로 중단하거나 종료할 수 있습니다.</p>
+      <ul class="policy-list mt-12">
+        <li>서버 점검, 시스템 업그레이드 등 기술적 사유</li>
+        <li>천재지변, 정전, 통신 장애 등 불가항력적 사유</li>
+        <li>서비스 운영 정책 변경 또는 사업상 필요</li>
+      </ul>
+      <p class="mt-16">
+        서비스 종료 시 <strong>최소 30일 전</strong>에 앱 내 공지 또는 이메일로 안내합니다.
+        단, 불가항력적 사유의 경우 사전 공지가 어려울 수 있습니다.
+      </p>
+    </div>
+  </div>
+
+  <!-- ── 9. 책임 제한 ── -->
+  <div class="section" id="s9">
+    <div class="section-head">
+      <div class="section-num">9</div>
+      <div class="section-title">책임 제한</div>
+    </div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>운영자는 GPS 신호 불량, 네트워크 장애 등으로 인한 위치 오차에 대해 책임을 지지 않습니다.</li>
+        <li>이용자 간 거래·약속 등으로 발생한 분쟁에 운영자는 책임을 지지 않습니다.</li>
+        <li>이용자가 제공한 정보의 허위·부정확함으로 발생한 피해는 이용자 책임입니다.</li>
+        <li>무료로 제공하는 서비스의 경우 관련 법령이 허용하는 범위 내에서 책임이 제한됩니다.</li>
+        <li>제3자(네이버, Google 등)의 서비스 장애로 인한 문제에 대해 운영자는 책임을 지지 않습니다.</li>
+      </ul>
+      <div class="callout green mt-16">
+        <span class="callout-icon">✅</span>
+        <span>운영자의 고의 또는 중과실로 인한 이용자 피해에 대해서는 관련 법령에 따라
+        책임을 집니다.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 10. 분쟁 해결 ── -->
+  <div class="section" id="s10">
+    <div class="section-head">
+      <div class="section-num">10</div>
+      <div class="section-title">분쟁 해결 및 준거법</div>
+    </div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>본 약관은 <strong>대한민국 법률</strong>에 따라 해석·적용됩니다.</li>
+        <li>서비스 이용과 관련한 분쟁은 먼저 운영자와 이용자 간 협의로 해결합니다.</li>
+        <li>협의가 이루어지지 않는 경우 <strong>민사소송법</strong>에 따른 관할 법원에서 해결합니다.</li>
+        <li>소비자 피해 관련 상담은 한국소비자원(1372) 또는 공정거래위원회에 신고할 수 있습니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ── 11. 문의 ── -->
+  <div class="contact-section" id="s11">
+    <h2>서비스 문의 및 약관 관련 안내</h2>
+    <p>약관 관련 문의, 계정 이슈, 불법 행위 신고는 아래로 연락해 주세요</p>
+    <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
+    <p class="mt-12" style="font-size:13px; opacity:.65;">임지환 · ROAD-I 운영자 · 7일 이내 답변</p>
+    <div class="contact-sub">
+      소비자 분쟁 | 한국소비자원 1372 · 공정거래위원회 1400<br>
+      개인정보 침해 | 개인정보보호위원회 privacy.go.kr · 국번없이 182
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<footer>
+  <p>
+    <strong>ROAD-I</strong> &nbsp;·&nbsp;
+    운영자: 임지환 &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">개인정보처리방침</a>
+    &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/road-i/terms">서비스 이용약관</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
