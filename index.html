@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>서비스 이용약관 | ROAD-I</title>
+  <title>利用規約 / Terms of Service / 서비스 이용약관 | ROAD-I</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
   <style>
     :root {
       --primary:       #0A5C4A;
@@ -26,10 +26,35 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Noto Sans KR', sans-serif;
+      font-family: 'Noto Sans KR', 'Noto Sans JP', sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.85;
+    }
+
+    /* ── 언어 전환 바 ── */
+    .lang-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 32px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .lang-btn {
+      padding: 4px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: transparent;
+      font-size: 12px;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
     }
 
     /* ══════════════ HEADER ══════════════ */
@@ -329,12 +354,28 @@
       .section-body { padding: 18px 16px; }
       .summary-grid { grid-template-columns: 1fr 1fr; }
       .contact-section { padding: 28px 20px; }
+      .lang-bar { padding: 8px 20px; }
     }
+
+    /* 언어별 콘텐츠 전환 */
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
   </style>
 </head>
 <body>
 
-<!-- ══ HEADER ══ -->
+<!-- ── 언어 전환 바 ── -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('ko')">한국어</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+  <button class="lang-btn" onclick="setLang('ja')">日本語</button>
+</div>
+
+<!-- ══════════════════════════════════════
+     한국어 (ko)
+══════════════════════════════════════ -->
+<div data-lang="ko" class="active">
+
 <header>
   <div class="header-inner">
     <div class="header-badge">ROAD-I 서비스 이용약관</div>
@@ -347,141 +388,82 @@
   </div>
 </header>
 
-<!-- ══ TOC ══ -->
 <div class="toc-wrap">
   <div class="toc-inner">
     <div class="toc-label">목차</div>
     <ul class="toc-list">
-      <li><a href="#s1">1. 목적</a></li>
-      <li><a href="#s2">2. 정의</a></li>
-      <li><a href="#s3">3. 약관의 효력</a></li>
-      <li><a href="#s4">4. 서비스 내용</a></li>
-      <li><a href="#s5">5. 이용 자격</a></li>
-      <li><a href="#s6">6. 회원 의무</a></li>
-      <li><a href="#s7">7. 금지 행위</a></li>
-      <li><a href="#s8">8. 서비스 중단</a></li>
-      <li><a href="#s9">9. 책임 제한</a></li>
-      <li><a href="#s10">10. 분쟁 해결</a></li>
-      <li><a href="#s11">11. 문의</a></li>
+      <li><a href="#ko-s1">1. 목적</a></li>
+      <li><a href="#ko-s2">2. 정의</a></li>
+      <li><a href="#ko-s3">3. 약관의 효력</a></li>
+      <li><a href="#ko-s4">4. 서비스 내용</a></li>
+      <li><a href="#ko-s5">5. 이용 자격</a></li>
+      <li><a href="#ko-s6">6. 회원 의무</a></li>
+      <li><a href="#ko-s7">7. 금지 행위</a></li>
+      <li><a href="#ko-s8">8. 서비스 중단</a></li>
+      <li><a href="#ko-s9">9. 책임 제한</a></li>
+      <li><a href="#ko-s10">10. 분쟁 해결</a></li>
+      <li><a href="#ko-s11">11. 문의</a></li>
     </ul>
   </div>
 </div>
 
-<!-- ══ MAIN ══ -->
 <div class="main">
-
-  <!-- 요약 카드 -->
   <div class="summary-card">
     <div class="summary-card-title">📋 한눈에 보기</div>
-    <div style="font-size:14px; color:var(--text-muted);">
-      ROAD-I는 <strong>실시간 위치 공유 및 길찾기</strong> 서비스입니다. 핵심 이용 조건을 확인하세요.
-    </div>
+    <div style="font-size:14px; color:var(--text-muted);">ROAD-I는 <strong>실시간 위치 공유 및 길찾기</strong> 서비스입니다. 핵심 이용 조건을 확인하세요.</div>
     <div class="summary-grid">
-      <div class="summary-item">
-        <div class="summary-item-label">이용 연령</div>
-        만 13세 이상
-      </div>
-      <div class="summary-item">
-        <div class="summary-item-label">서비스</div>
-        위치공유·길찾기·상점연결
-      </div>
-      <div class="summary-item">
-        <div class="summary-item-label">광고·판매</div>
-        없음
-      </div>
-      <div class="summary-item">
-        <div class="summary-item-label">분쟁 관할</div>
-        대한민국 법원
-      </div>
+      <div class="summary-item"><div class="summary-item-label">이용 연령</div>만 13세 이상</div>
+      <div class="summary-item"><div class="summary-item-label">서비스</div>위치공유·길찾기·상점연결</div>
+      <div class="summary-item"><div class="summary-item-label">광고·판매</div>없음</div>
+      <div class="summary-item"><div class="summary-item-label">분쟁 관할</div>대한민국 법원</div>
     </div>
   </div>
 
-  <!-- ── 1. 목적 ── -->
-  <div class="section" id="s1">
-    <div class="section-head">
-      <div class="section-num">1</div>
-      <div class="section-title">목적</div>
-    </div>
+  <div class="section" id="ko-s1">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">목적</div></div>
     <div class="section-body">
-      <p>
-        본 약관은 임지환(이하 "운영자")이 운영하는 <strong>ROAD-I</strong>(이하 "서비스")의
-        이용 조건, 절차, 운영자와 이용자의 권리·의무 및 책임 사항을 규정함을 목적으로 합니다.
-      </p>
+      <p>본 약관은 임지환(이하 "운영자")이 운영하는 <strong>ROAD-I</strong>(이하 "서비스")의 이용 조건, 절차, 운영자와 이용자의 권리·의무 및 책임 사항을 규정함을 목적으로 합니다.</p>
       <div class="callout yellow mt-16">
         <span class="callout-icon">⚠️</span>
-        <span>본 서비스는 <strong>만 13세 이상</strong>만 이용 가능합니다.
-        만 13세 미만은 보호자의 동의 없이 서비스를 이용할 수 없습니다.</span>
+        <span>본 서비스는 <strong>만 13세 이상</strong>만 이용 가능합니다. 만 13세 미만은 보호자의 동의 없이 서비스를 이용할 수 없습니다.</span>
       </div>
     </div>
   </div>
 
-  <!-- ── 2. 정의 ── -->
-  <div class="section" id="s2">
-    <div class="section-head">
-      <div class="section-num">2</div>
-      <div class="section-title">용어 정의</div>
-    </div>
+  <div class="section" id="ko-s2">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">용어 정의</div></div>
     <div class="section-body">
       <div class="table-wrap">
         <table>
-          <thead>
-            <tr><th>용어</th><th>정의</th></tr>
-          </thead>
+          <thead><tr><th>용어</th><th>정의</th></tr></thead>
           <tbody>
-            <tr>
-              <td><strong>서비스</strong></td>
-              <td>ROAD-I 앱을 통해 운영자가 제공하는 위치 공유, 길찾기, 상점 연결 등 모든 기능</td>
-            </tr>
-            <tr>
-              <td><strong>이용자</strong></td>
-              <td>본 약관에 동의하고 서비스를 이용하는 모든 사람</td>
-            </tr>
-            <tr>
-              <td><strong>회원</strong></td>
-              <td>계정을 등록하고 로그인한 이용자</td>
-            </tr>
-            <tr>
-              <td><strong>관리자(Organizer)</strong></td>
-              <td>가족 그룹을 생성하고 위치를 조회하는 역할</td>
-            </tr>
-            <tr>
-              <td><strong>가족원(Member)</strong></td>
-              <td>그룹에 참여해 위치를 공유하는 역할</td>
-            </tr>
-            <tr>
-              <td><strong>샵(Shop)</strong></td>
-              <td>서비스 내에 등록된 상점·업체</td>
-            </tr>
+            <tr><td><strong>서비스</strong></td><td>ROAD-I 앱을 통해 운영자가 제공하는 위치 공유, 길찾기, 상점 연결 등 모든 기능</td></tr>
+            <tr><td><strong>이용자</strong></td><td>본 약관에 동의하고 서비스를 이용하는 모든 사람</td></tr>
+            <tr><td><strong>회원</strong></td><td>계정을 등록하고 로그인한 이용자</td></tr>
+            <tr><td><strong>관리자(Organizer)</strong></td><td>가족 그룹을 생성하고 위치를 조회하는 역할</td></tr>
+            <tr><td><strong>가족원(Member)</strong></td><td>그룹에 참여해 위치를 공유하는 역할</td></tr>
+            <tr><td><strong>샵(Shop)</strong></td><td>서비스 내에 등록된 상점·업체</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </div>
 
-  <!-- ── 3. 약관의 효력 ── -->
-  <div class="section" id="s3">
-    <div class="section-head">
-      <div class="section-num">3</div>
-      <div class="section-title">약관의 효력 및 변경</div>
-    </div>
+  <div class="section" id="ko-s3">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">약관의 효력 및 변경</div></div>
     <div class="section-body">
       <ul class="policy-list">
         <li>본 약관은 서비스 화면 게시 또는 앱 내 공지로 효력이 발생합니다.</li>
         <li>운영자는 필요 시 관련 법령 범위 내에서 약관을 변경할 수 있습니다.</li>
-        <li>약관 변경 시 <strong>변경일 7일 전</strong>에 앱 내 공지합니다.
-            중요 내용 변경 시 <strong>30일 전</strong> 사전 안내합니다.</li>
+        <li>약관 변경 시 <strong>변경일 7일 전</strong>에 앱 내 공지합니다. 중요 내용 변경 시 <strong>30일 전</strong> 사전 안내합니다.</li>
         <li>변경된 약관에 동의하지 않으면 서비스 이용을 중단하고 탈퇴할 수 있습니다.</li>
         <li>변경 공지 후 계속 서비스를 이용하면 변경 약관에 동의한 것으로 봅니다.</li>
       </ul>
     </div>
   </div>
 
-  <!-- ── 4. 서비스 내용 ── -->
-  <div class="section" id="s4">
-    <div class="section-head">
-      <div class="section-num">4</div>
-      <div class="section-title">서비스 내용</div>
-    </div>
+  <div class="section" id="ko-s4">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">서비스 내용</div></div>
     <div class="section-body">
       <p>운영자는 다음 서비스를 제공합니다.</p>
       <ul class="policy-list mt-12">
@@ -494,18 +476,13 @@
       </ul>
       <div class="callout blue mt-16">
         <span class="callout-icon">ℹ️</span>
-        <span>서비스 내용은 운영자의 판단에 따라 추가·변경·삭제될 수 있으며,
-        중요 변경 시 사전 공지합니다.</span>
+        <span>서비스 내용은 운영자의 판단에 따라 추가·변경·삭제될 수 있으며, 중요 변경 시 사전 공지합니다.</span>
       </div>
     </div>
   </div>
 
-  <!-- ── 5. 이용 자격 ── -->
-  <div class="section" id="s5">
-    <div class="section-head">
-      <div class="section-num">5</div>
-      <div class="section-title">이용 자격 및 계정</div>
-    </div>
+  <div class="section" id="ko-s5">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">이용 자격 및 계정</div></div>
     <div class="section-body">
       <ul class="policy-list">
         <li>서비스는 <strong>만 13세 이상</strong>이면 누구나 이용 가능합니다.</li>
@@ -518,12 +495,8 @@
     </div>
   </div>
 
-  <!-- ── 6. 회원 의무 ── -->
-  <div class="section" id="s6">
-    <div class="section-head">
-      <div class="section-num">6</div>
-      <div class="section-title">이용자의 의무</div>
-    </div>
+  <div class="section" id="ko-s6">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">이용자의 의무</div></div>
     <div class="section-body">
       <p>이용자는 서비스 이용 시 다음 사항을 준수해야 합니다.</p>
       <ul class="policy-list mt-12">
@@ -537,12 +510,8 @@
     </div>
   </div>
 
-  <!-- ── 7. 금지 행위 ── -->
-  <div class="section" id="s7">
-    <div class="section-head">
-      <div class="section-num">7</div>
-      <div class="section-title">금지 행위</div>
-    </div>
+  <div class="section" id="ko-s7">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">금지 행위</div></div>
     <div class="section-body">
       <p>이용자는 다음 행위를 해서는 안 됩니다. 위반 시 서비스 이용이 제한되거나 법적 책임이 발생할 수 있습니다.</p>
       <ul class="policy-list mt-12">
@@ -556,18 +525,13 @@
       </ul>
       <div class="callout yellow mt-16">
         <span class="callout-icon">⚠️</span>
-        <span>금지 행위 적발 시 사전 통보 없이 계정이 정지·삭제될 수 있으며,
-        피해자에 대한 법적 책임을 질 수 있습니다.</span>
+        <span>금지 행위 적발 시 사전 통보 없이 계정이 정지·삭제될 수 있으며, 피해자에 대한 법적 책임을 질 수 있습니다.</span>
       </div>
     </div>
   </div>
 
-  <!-- ── 8. 서비스 중단 ── -->
-  <div class="section" id="s8">
-    <div class="section-head">
-      <div class="section-num">8</div>
-      <div class="section-title">서비스 중단 및 변경</div>
-    </div>
+  <div class="section" id="ko-s8">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">서비스 중단 및 변경</div></div>
     <div class="section-body">
       <p>운영자는 다음의 경우 서비스를 일시적으로 중단하거나 종료할 수 있습니다.</p>
       <ul class="policy-list mt-12">
@@ -575,19 +539,12 @@
         <li>천재지변, 정전, 통신 장애 등 불가항력적 사유</li>
         <li>서비스 운영 정책 변경 또는 사업상 필요</li>
       </ul>
-      <p class="mt-16">
-        서비스 종료 시 <strong>최소 30일 전</strong>에 앱 내 공지 또는 이메일로 안내합니다.
-        단, 불가항력적 사유의 경우 사전 공지가 어려울 수 있습니다.
-      </p>
+      <p class="mt-16">서비스 종료 시 <strong>최소 30일 전</strong>에 앱 내 공지 또는 이메일로 안내합니다. 단, 불가항력적 사유의 경우 사전 공지가 어려울 수 있습니다.</p>
     </div>
   </div>
 
-  <!-- ── 9. 책임 제한 ── -->
-  <div class="section" id="s9">
-    <div class="section-head">
-      <div class="section-num">9</div>
-      <div class="section-title">책임 제한</div>
-    </div>
+  <div class="section" id="ko-s9">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">책임 제한</div></div>
     <div class="section-body">
       <ul class="policy-list">
         <li>운영자는 GPS 신호 불량, 네트워크 장애 등으로 인한 위치 오차에 대해 책임을 지지 않습니다.</li>
@@ -598,18 +555,13 @@
       </ul>
       <div class="callout green mt-16">
         <span class="callout-icon">✅</span>
-        <span>운영자의 고의 또는 중과실로 인한 이용자 피해에 대해서는 관련 법령에 따라
-        책임을 집니다.</span>
+        <span>운영자의 고의 또는 중과실로 인한 이용자 피해에 대해서는 관련 법령에 따라 책임을 집니다.</span>
       </div>
     </div>
   </div>
 
-  <!-- ── 10. 분쟁 해결 ── -->
-  <div class="section" id="s10">
-    <div class="section-head">
-      <div class="section-num">10</div>
-      <div class="section-title">분쟁 해결 및 준거법</div>
-    </div>
+  <div class="section" id="ko-s10">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">분쟁 해결 및 준거법</div></div>
     <div class="section-body">
       <ul class="policy-list">
         <li>본 약관은 <strong>대한민국 법률</strong>에 따라 해석·적용됩니다.</li>
@@ -620,30 +572,490 @@
     </div>
   </div>
 
-  <!-- ── 11. 문의 ── -->
-  <div class="contact-section" id="s11">
+  <div class="contact-section" id="ko-s11">
     <h2>서비스 문의 및 약관 관련 안내</h2>
     <p>약관 관련 문의, 계정 이슈, 불법 행위 신고는 아래로 연락해 주세요</p>
     <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
     <p class="mt-12" style="font-size:13px; opacity:.65;">임지환 · ROAD-I 운영자 · 7일 이내 답변</p>
-    <div class="contact-sub">
-      소비자 분쟁 | 한국소비자원 1372 · 공정거래위원회 1400<br>
-      개인정보 침해 | 개인정보보호위원회 privacy.go.kr · 국번없이 182
-    </div>
+    <div class="contact-sub">소비자 분쟁 | 한국소비자원 1372 · 공정거래위원회 1400<br>개인정보 침해 | 개인정보보호위원회 privacy.go.kr · 국번없이 182</div>
   </div>
-
-</div><!-- /main -->
+</div>
 
 <footer>
-  <p>
-    <strong>ROAD-I</strong> &nbsp;·&nbsp;
-    운영자: 임지환 &nbsp;·&nbsp;
-    <a href="https://yimman421.github.io/privacy">개인정보처리방침</a>
-    &nbsp;·&nbsp;
-    <a href="https://yimman421.github.io/road-i/terms">서비스 이용약관</a>
+  <p><strong>ROAD-I</strong> &nbsp;·&nbsp; 운영자: 임지환 &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">개인정보처리방침</a> &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/term">서비스 이용약관</a>
   </p>
   <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
 </footer>
 
+</div><!-- /ko -->
+
+
+<!-- ══════════════════════════════════════
+     English (en)
+══════════════════════════════════════ -->
+<div data-lang="en">
+
+<header>
+  <div class="header-inner">
+    <div class="header-badge">ROAD-I Terms of Service</div>
+    <h1>Transparent and Fair<br><span>Service Terms</span></h1>
+    <div class="header-meta">
+      <span>📅 Effective: March 1, 2025</span>
+      <span>✏️ Last Updated: March 1, 2025</span>
+      <span>👤 Operator: Jihwan Lim</span>
+    </div>
+  </div>
+</header>
+
+<div class="toc-wrap">
+  <div class="toc-inner">
+    <div class="toc-label">Contents</div>
+    <ul class="toc-list">
+      <li><a href="#en-s1">1. Purpose</a></li>
+      <li><a href="#en-s2">2. Definitions</a></li>
+      <li><a href="#en-s3">3. Terms Validity</a></li>
+      <li><a href="#en-s4">4. Service Content</a></li>
+      <li><a href="#en-s5">5. Eligibility</a></li>
+      <li><a href="#en-s6">6. User Obligations</a></li>
+      <li><a href="#en-s7">7. Prohibited Acts</a></li>
+      <li><a href="#en-s8">8. Service Suspension</a></li>
+      <li><a href="#en-s9">9. Liability</a></li>
+      <li><a href="#en-s10">10. Dispute Resolution</a></li>
+      <li><a href="#en-s11">11. Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="summary-card">
+    <div class="summary-card-title">📋 At a Glance</div>
+    <div style="font-size:14px; color:var(--text-muted);">ROAD-I is a <strong>real-time location sharing and navigation</strong> service. Key conditions below.</div>
+    <div class="summary-grid">
+      <div class="summary-item"><div class="summary-item-label">Age Requirement</div>13 years or older</div>
+      <div class="summary-item"><div class="summary-item-label">Service</div>Location · Navigation · Shop</div>
+      <div class="summary-item"><div class="summary-item-label">Ads / Sales</div>None</div>
+      <div class="summary-item"><div class="summary-item-label">Jurisdiction</div>Korean Courts</div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s1">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">Purpose</div></div>
+    <div class="section-body">
+      <p>These Terms of Service govern the conditions, procedures, and the rights and obligations of the Operator (Jihwan Lim) and users regarding the <strong>ROAD-I</strong> service.</p>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>This Service is available only to users <strong>aged 13 and above</strong>. Users under 13 may not use the Service without parental consent.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s2">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">Definitions</div></div>
+    <div class="section-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Service</strong></td><td>All features provided through the ROAD-I app, including location sharing, navigation, and shop connections</td></tr>
+            <tr><td><strong>User</strong></td><td>Any person who agrees to these Terms and uses the Service</td></tr>
+            <tr><td><strong>Member</strong></td><td>A user who has registered an account and logged in</td></tr>
+            <tr><td><strong>Organizer</strong></td><td>A role that creates family groups and views location information</td></tr>
+            <tr><td><strong>Family Member</strong></td><td>A role that joins a group and shares location</td></tr>
+            <tr><td><strong>Shop</strong></td><td>A store or business registered within the Service</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s3">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">Terms Validity &amp; Changes</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>These Terms take effect when posted on the service screen or announced in-app.</li>
+        <li>The Operator may update these Terms within the scope of applicable laws when necessary.</li>
+        <li>Changes will be announced in-app <strong>7 days before</strong> taking effect. Significant changes will be announced <strong>30 days</strong> in advance.</li>
+        <li>If you disagree with the updated Terms, you may stop using the Service and delete your account.</li>
+        <li>Continued use after the notice constitutes acceptance of the updated Terms.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="en-s4">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">Service Content</div></div>
+    <div class="section-body">
+      <p>The Operator provides the following services:</p>
+      <ul class="policy-list mt-12">
+        <li><strong>Real-time Location Sharing</strong> — GPS location sharing among family or group members</li>
+        <li><strong>Family Group Management</strong> — Invite-code based family connection, location sharing ON/OFF</li>
+        <li><strong>Temporary Groups (Gatherings)</strong> — Short-term group creation and chat for specific purposes</li>
+        <li><strong>Navigation</strong> — Route guidance via Naver Maps API and OSRM</li>
+        <li><strong>Shop Connection</strong> — Location-based store discovery and promotional message reception</li>
+        <li><strong>Personal Place Management</strong> — Save and manage frequently visited places</li>
+      </ul>
+      <div class="callout blue mt-16">
+        <span class="callout-icon">ℹ️</span>
+        <span>Service content may be added, modified, or removed at the Operator's discretion. Significant changes will be announced in advance.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s5">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">Eligibility &amp; Account</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>The Service is available to anyone <strong>aged 13 or above</strong>.</li>
+        <li>Registration is done through Google Social Login.</li>
+        <li>Accounts are for personal use only and may not be transferred or shared with others.</li>
+        <li>Registration with false information may result in service restrictions.</li>
+        <li>You are responsible for maintaining the security of your account (passwords, etc.).</li>
+        <li>Any suspicious account activity must be reported to the Operator immediately.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="en-s6">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">User Obligations</div></div>
+    <div class="section-body">
+      <p>Users must comply with the following when using the Service:</p>
+      <ul class="policy-list mt-12">
+        <li>Comply with applicable laws and these Terms</li>
+        <li>Do not infringe upon the rights of the Operator or third parties</li>
+        <li>Do not collect or use others' personal data (including location) without authorization</li>
+        <li>Do not register false information or engage in fraudulent activity</li>
+        <li>Do not disrupt the stable operation of the Service</li>
+        <li>Family location sharing must be used based on <strong>mutual consent</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="en-s7">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">Prohibited Acts</div></div>
+    <div class="section-body">
+      <p>The following acts are prohibited. Violations may result in service suspension or legal liability.</p>
+      <ul class="policy-list mt-12">
+        <li>Tracking or collecting others' location data without consent</li>
+        <li>Unauthorized access, hacking, or distribution of malware</li>
+        <li>Sending commercial spam or making abnormal bulk requests</li>
+        <li>Impersonating others or registering false group or shop information</li>
+        <li>Stalking, harassment, or defamation via the Service</li>
+        <li>Infringing on intellectual property rights including copyrights</li>
+        <li>Any act that violates applicable laws</li>
+      </ul>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>Violations may result in account suspension or deletion without prior notice, and may expose you to legal liability.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s8">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">Service Suspension &amp; Changes</div></div>
+    <div class="section-body">
+      <p>The Operator may temporarily suspend or terminate the Service in the following cases:</p>
+      <ul class="policy-list mt-12">
+        <li>Technical reasons such as server maintenance or system upgrades</li>
+        <li>Force majeure events such as natural disasters, power outages, or communication failures</li>
+        <li>Changes in service policy or business necessity</li>
+      </ul>
+      <p class="mt-16">Service termination will be announced in-app or via email <strong>at least 30 days</strong> in advance. In cases of force majeure, advance notice may not be possible.</p>
+    </div>
+  </div>
+
+  <div class="section" id="en-s9">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">Limitation of Liability</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>The Operator is not responsible for location inaccuracies caused by poor GPS signals or network failures.</li>
+        <li>The Operator is not liable for disputes arising from transactions or agreements between users.</li>
+        <li>Damages resulting from false or inaccurate information provided by users are the user's responsibility.</li>
+        <li>For free services, liability is limited to the extent permitted by applicable law.</li>
+        <li>The Operator is not responsible for issues caused by third-party service failures (e.g., Naver, Google).</li>
+      </ul>
+      <div class="callout green mt-16">
+        <span class="callout-icon">✅</span>
+        <span>The Operator accepts liability for damages caused by intentional misconduct or gross negligence in accordance with applicable law.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="en-s10">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">Dispute Resolution &amp; Governing Law</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>These Terms are governed by the <strong>laws of the Republic of Korea</strong>.</li>
+        <li>Disputes related to the Service will first be resolved through negotiation between the Operator and the user.</li>
+        <li>Unresolved disputes will be settled by the competent court under the <strong>Civil Procedure Act</strong>.</li>
+        <li>Consumer complaints may be directed to the Korea Consumer Agency (1372) or the Fair Trade Commission.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="en-s11">
+    <h2>Service Inquiries &amp; Terms Guidance</h2>
+    <p>For terms-related inquiries, account issues, or illegal activity reports, please contact us</p>
+    <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
+    <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I Operator · Response within 7 days</p>
+    <div class="contact-sub">Consumer Disputes | Korea Consumer Agency 1372 · Fair Trade Commission 1400<br>Privacy Complaints | Personal Information Protection Commission privacy.go.kr · 182</div>
+  </div>
+</div>
+
+<footer>
+  <p><strong>ROAD-I</strong> &nbsp;·&nbsp; Operator: Jihwan Lim &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">Privacy Policy</a> &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/term">Terms of Service</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
+</footer>
+
+</div><!-- /en -->
+
+
+<!-- ══════════════════════════════════════
+     日本語 (ja)
+══════════════════════════════════════ -->
+<div data-lang="ja">
+
+<header>
+  <div class="header-inner">
+    <div class="header-badge">ROAD-I 利用規約</div>
+    <h1>透明かつ公正な<br><span>サービス利用ルール</span></h1>
+    <div class="header-meta">
+      <span>📅 施行日: 2025年3月1日</span>
+      <span>✏️ 最終更新: 2025年3月1日</span>
+      <span>👤 運営者: Jihwan Lim</span>
+    </div>
+  </div>
+</header>
+
+<div class="toc-wrap">
+  <div class="toc-inner">
+    <div class="toc-label">目次</div>
+    <ul class="toc-list">
+      <li><a href="#ja-s1">1. 目的</a></li>
+      <li><a href="#ja-s2">2. 定義</a></li>
+      <li><a href="#ja-s3">3. 規約の効力</a></li>
+      <li><a href="#ja-s4">4. サービス内容</a></li>
+      <li><a href="#ja-s5">5. 利用資格</a></li>
+      <li><a href="#ja-s6">6. ユーザーの義務</a></li>
+      <li><a href="#ja-s7">7. 禁止行為</a></li>
+      <li><a href="#ja-s8">8. サービス停止</a></li>
+      <li><a href="#ja-s9">9. 免責事項</a></li>
+      <li><a href="#ja-s10">10. 紛争解決</a></li>
+      <li><a href="#ja-s11">11. お問い合わせ</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="summary-card">
+    <div class="summary-card-title">📋 概要</div>
+    <div style="font-size:14px; color:var(--text-muted);">ROAD-I は<strong>リアルタイム位置共有・ナビゲーション</strong>サービスです。主な利用条件をご確認ください。</div>
+    <div class="summary-grid">
+      <div class="summary-item"><div class="summary-item-label">利用年齢</div>13歳以上</div>
+      <div class="summary-item"><div class="summary-item-label">サービス</div>位置共有・ナビ・ショップ</div>
+      <div class="summary-item"><div class="summary-item-label">広告・販売</div>なし</div>
+      <div class="summary-item"><div class="summary-item-label">管轄</div>大韓民国裁判所</div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s1">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">目的</div></div>
+    <div class="section-body">
+      <p>本規約は、Jihwan Lim（以下「運営者」）が運営する<strong>ROAD-I</strong>（以下「サービス」）の利用条件、手続き、および運営者とユーザーの権利・義務・責任事項を定めることを目的とします。</p>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>本サービスは<strong>13歳以上</strong>のみご利用いただけます。13歳未満の方は保護者の同意なしにサービスをご利用いただけません。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s2">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">用語の定義</div></div>
+    <div class="section-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>用語</th><th>定義</th></tr></thead>
+          <tbody>
+            <tr><td><strong>サービス</strong></td><td>ROAD-Iアプリを通じて運営者が提供する位置共有、ナビゲーション、ショップ連携等のすべての機能</td></tr>
+            <tr><td><strong>ユーザー</strong></td><td>本規約に同意し、サービスを利用するすべての人</td></tr>
+            <tr><td><strong>メンバー</strong></td><td>アカウントを登録しログインしたユーザー</td></tr>
+            <tr><td><strong>オーガナイザー（Organizer）</strong></td><td>家族グループを作成し、位置情報を閲覧する役割</td></tr>
+            <tr><td><strong>ファミリーメンバー（Member）</strong></td><td>グループに参加し位置情報を共有する役割</td></tr>
+            <tr><td><strong>ショップ（Shop）</strong></td><td>サービス内に登録された店舗・事業者</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s3">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">規約の効力および変更</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本規約はサービス画面への掲示またはアプリ内通知により効力が発生します。</li>
+        <li>運営者は必要に応じて、関連法令の範囲内で規約を変更することができます。</li>
+        <li>規約変更時は変更日の<strong>7日前</strong>にアプリ内でお知らせします。重要な変更は<strong>30日前</strong>に事前告知します。</li>
+        <li>変更後の規約に同意しない場合は、サービスの利用を停止し退会することができます。</li>
+        <li>変更の告知後もサービスをご利用の場合は、変更後の規約に同意したものとみなします。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s4">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">サービス内容</div></div>
+    <div class="section-body">
+      <p>運営者は以下のサービスを提供します。</p>
+      <ul class="policy-list mt-12">
+        <li><strong>リアルタイム位置共有</strong> — 家族またはグループメンバー間のGPS位置共有</li>
+        <li><strong>家族グループ管理</strong> — 招待コードによる家族連携、位置共有のON/OFF</li>
+        <li><strong>臨時グループ（集まり）</strong> — 特定目的のための短期グループ作成およびチャット</li>
+        <li><strong>ナビゲーション</strong> — Naver Maps APIおよびOSRMによる経路案内</li>
+        <li><strong>ショップ連携</strong> — 位置情報ベースの店舗探索およびプロモーションメッセージ受信</li>
+        <li><strong>個人の場所管理</strong> — よく行く場所の保存および管理</li>
+      </ul>
+      <div class="callout blue mt-16">
+        <span class="callout-icon">ℹ️</span>
+        <span>サービス内容は運営者の判断により追加・変更・削除される場合があります。重要な変更は事前にお知らせします。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s5">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">利用資格およびアカウント</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>サービスは<strong>13歳以上</strong>であればどなたでもご利用いただけます。</li>
+        <li>会員登録はGoogleソーシャルログインで行います。</li>
+        <li>アカウントはご本人のみがご利用いただけます。他者への譲渡・共有はできません。</li>
+        <li>虚偽の情報で登録した場合、サービスの利用が制限される場合があります。</li>
+        <li>アカウントのセキュリティ（パスワード等）はユーザー本人が責任を負います。</li>
+        <li>アカウントに不審な点を発見した場合は、直ちに運営者へご連絡ください。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s6">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">ユーザーの義務</div></div>
+    <div class="section-body">
+      <p>ユーザーはサービス利用にあたり、以下の事項を遵守してください。</p>
+      <ul class="policy-list mt-12">
+        <li>関連法令および本規約の遵守</li>
+        <li>運営者または第三者の権利を侵害する行為の禁止</li>
+        <li>他者の個人情報（位置情報を含む）の無断収集・利用の禁止</li>
+        <li>虚偽情報の登録および詐欺的行為の禁止</li>
+        <li>サービスの安定的な運営を妨げる行為の禁止</li>
+        <li>家族の位置共有機能は<strong>相互同意</strong>に基づいて使用すること</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s7">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">禁止行為</div></div>
+    <div class="section-body">
+      <p>以下の行為は禁止されています。違反した場合、サービスの利用制限や法的責任が生じる可能性があります。</p>
+      <ul class="policy-list mt-12">
+        <li>他者の位置情報を同意なく追跡・収集する行為</li>
+        <li>サービスシステムへの不正アクセス、ハッキング、マルウェアの配布</li>
+        <li>商業的スパムメッセージの送信または異常な大量リクエスト</li>
+        <li>他者へのなりすましや虚偽のグループ・ショップ情報の登録</li>
+        <li>サービスを利用したストーキング、嫌がらせ、名誉毀損行為</li>
+        <li>著作権等の知的財産権を侵害する行為</li>
+        <li>関連法令に違反するすべての行為</li>
+      </ul>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>禁止行為が発覚した場合、事前通知なくアカウントの停止・削除を行う場合があり、被害者への法的責任を負う可能性があります。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s8">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">サービスの停止および変更</div></div>
+    <div class="section-body">
+      <p>運営者は以下の場合、サービスを一時停止または終了することができます。</p>
+      <ul class="policy-list mt-12">
+        <li>サーバーメンテナンス、システムアップグレード等の技術的理由</li>
+        <li>天災、停電、通信障害等の不可抗力的な理由</li>
+        <li>サービス運営ポリシーの変更または事業上の必要性</li>
+      </ul>
+      <p class="mt-16">サービスを終了する場合は、<strong>少なくとも30日前</strong>にアプリ内または電子メールでお知らせします。ただし、不可抗力の場合は事前の通知が困難な場合があります。</p>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s9">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">免責事項</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>GPS信号不良やネットワーク障害等による位置情報の誤差について、運営者は責任を負いません。</li>
+        <li>ユーザー間の取引・約束等から生じた紛争について、運営者は責任を負いません。</li>
+        <li>ユーザーが提供した虚偽または不正確な情報から生じた損害はユーザーの責任です。</li>
+        <li>無料で提供するサービスについては、関連法令が許容する範囲内で責任が制限されます。</li>
+        <li>第三者（Naver、Google等）のサービス障害によって生じた問題について、運営者は責任を負いません。</li>
+      </ul>
+      <div class="callout green mt-16">
+        <span class="callout-icon">✅</span>
+        <span>運営者の故意または重大な過失によりユーザーに生じた損害については、関連法令に従い責任を負います。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s10">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">紛争解決および準拠法</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本規約は<strong>大韓民国の法律</strong>に従って解釈・適用されます。</li>
+        <li>サービス利用に関する紛争は、まず運営者とユーザーの間で協議により解決します。</li>
+        <li>協議が成立しない場合は、<strong>民事訴訟法</strong>に基づく管轄裁判所で解決します。</li>
+        <li>消費者被害に関する相談は韓国消費者院（1372）または公正取引委員会に申告できます。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="ja-s11">
+    <h2>サービスのお問い合わせおよび規約に関するご案内</h2>
+    <p>規約に関するお問い合わせ、アカウントの問題、不正行為の報告は以下までご連絡ください</p>
+    <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
+    <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I 運営者 · 7日以内にご返答いたします</p>
+    <div class="contact-sub">消費者紛争 | 韓国消費者院 1372 · 公正取引委員会 1400<br>個人情報侵害 | 個人情報保護委員会 privacy.go.kr · 182</div>
+  </div>
+</div>
+
+<footer>
+  <p><strong>ROAD-I</strong> &nbsp;·&nbsp; 運営者: Jihwan Lim &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">プライバシーポリシー</a> &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/term">利用規約</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
+</footer>
+
+</div><!-- /ja -->
+
+
+<script>
+  const allLangDivs = document.querySelectorAll('[data-lang]');
+  const allLangBtns = document.querySelectorAll('.lang-btn');
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    allLangDivs.forEach(el => {
+      el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+    });
+    allLangBtns.forEach(btn => {
+      const map = { ko: '한국어', en: 'English', ja: '日本語' };
+      btn.classList.toggle('active', btn.textContent.trim() === map[lang]);
+    });
+    const url = new URL(window.location);
+    url.searchParams.set('lang', lang);
+    history.replaceState(null, '', url);
+  }
+
+  (function () {
+    const p = new URLSearchParams(window.location.search).get('lang');
+    if (p === 'en' || p === 'ja') setLang(p);
+  })();
+</script>
 </body>
 </html>
