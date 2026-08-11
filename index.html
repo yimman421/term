@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>利用規約 / Terms of Service / 서비스 이용약관 | ROAD-I</title>
+  <title>利用規約 / Terms of Service / 서비스 이용약관 / 服务条款 | ROAD-I</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
   <style>
     :root {
       --primary:       #0A5C4A;
@@ -26,7 +26,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Noto Sans KR', 'Noto Sans JP', sans-serif;
+      font-family: 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.85;
@@ -369,6 +369,8 @@
   <button class="lang-btn active" onclick="setLang('ko')">한국어</button>
   <button class="lang-btn" onclick="setLang('en')">English</button>
   <button class="lang-btn" onclick="setLang('ja')">日本語</button>
+  <button class="lang-btn" onclick="setLang('zh')">中文(简)</button>
+  <button class="lang-btn" onclick="setLang('zh-TW')">中文(繁)</button>
 </div>
 
 <!-- ══════════════════════════════════════
@@ -402,7 +404,9 @@
       <li><a href="#ko-s8">8. 서비스 중단</a></li>
       <li><a href="#ko-s9">9. 책임 제한</a></li>
       <li><a href="#ko-s10">10. 분쟁 해결</a></li>
-      <li><a href="#ko-s11">11. 문의</a></li>
+      <li><a href="#ko-s11">11. 유료 서비스</a></li>
+      <li><a href="#ko-s12">12. 청약철회·환불</a></li>
+      <li><a href="#ko-s13">13. 문의</a></li>
     </ul>
   </div>
 </div>
@@ -572,11 +576,89 @@
     </div>
   </div>
 
-  <div class="contact-section" id="ko-s11">
+  <div class="section" id="ko-s11">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">유료 서비스 및 결제</div></div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">운영자는 아래의 유료 서비스를 Google Play 및 App Store 인앱결제를 통해 제공합니다. 결제 처리는 각 스토어의 결제 시스템에 따릅니다.</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:8px 12px;text-align:left;">상품명</th>
+              <th style="padding:8px 12px;text-align:left;">설명</th>
+              <th style="padding:8px 12px;text-align:right;">가격</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:8px 12px;">가족 초대권</td>
+              <td style="padding:8px 12px;">가족 그룹 초대장 1매</td>
+              <td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩2,900</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:8px 12px;">가족 그룹방 추가 슬롯</td>
+              <td style="padding:8px 12px;">가족 그룹방 1개 추가</td>
+              <td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩5,900</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:8px 12px;">상점 맵 이팩트</td>
+              <td style="padding:8px 12px;">지도 골드 마커 강조 효과</td>
+              <td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:8px 12px;">클러스터 최상단 노출</td>
+              <td style="padding:8px 12px;">클러스터 목록 상단 우선 표시</td>
+              <td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td>
+            </tr>
+            <tr>
+              <td style="padding:8px 12px;">그룹방 무제한권</td>
+              <td style="padding:8px 12px;">기간제 그룹방을 영구 그룹방으로 전환</td>
+              <td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩4,900</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list" style="margin-top:16px;">
+        <li>결제는 <strong>Google Play 결제</strong> 또는 <strong>App Store 인앱결제</strong>를 통해 처리됩니다.</li>
+        <li>결제 금액은 부가세(VAT)가 포함된 금액입니다.</li>
+        <li>결제 관련 문의는 각 스토어 고객센터 또는 운영자 이메일로 연락해 주세요.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="ko-s12">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">청약철회 및 환불</div></div>
+    <div class="section-body">
+      <div class="warn-box" style="background:var(--warn-bg);border-left:4px solid var(--warn-border);padding:12px 16px;border-radius:4px;margin-bottom:16px;font-size:13px;color:var(--warn-text);">
+        ⚠️ 본 조항은 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조에 따라 작성되었습니다.
+      </div>
+      <ul class="policy-list">
+        <li>이용자는 유료 서비스 구매일로부터 <strong>7일 이내</strong>에 청약철회를 요청할 수 있습니다.</li>
+        <li>단, 디지털 콘텐츠의 특성상 아래 경우에는 청약철회가 제한됩니다.
+          <ul style="margin-top:6px;margin-left:16px;">
+            <li>구매 즉시 사용(활성화)된 콘텐츠 (예: 그룹방 무제한권 적용 완료, 마커 이팩트 활성화 등)</li>
+            <li>이미 사용하여 재사용이 불가능한 소모성 아이템</li>
+          </ul>
+        </li>
+        <li>청약철회 또는 환불 요청은 <strong>yimman421@gmail.com</strong>으로 주문 정보(구매 영수증, 계정 이메일)를 포함하여 연락해 주세요.</li>
+        <li>환불은 접수 후 <strong>3영업일 이내</strong>에 각 스토어(Google Play / App Store)의 환불 정책에 따라 처리됩니다.</li>
+        <li>결제 취소는 Google Play Console 또는 App Store Connect를 통해 처리되며, 환불 금액은 원결제 수단으로 반환됩니다.</li>
+        <li>소비자 피해 관련 분쟁은 <strong>한국소비자원(1372)</strong> 또는 <strong>공정거래위원회(1400)</strong>에 신고할 수 있습니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="ko-s13">
     <h2>서비스 문의 및 약관 관련 안내</h2>
     <p>약관 관련 문의, 계정 이슈, 불법 행위 신고는 아래로 연락해 주세요</p>
     <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
     <p class="mt-12" style="font-size:13px; opacity:.65;">임지환 · ROAD-I 운영자 · 7일 이내 답변</p>
+    <div class="contact-sub" style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:2;">
+      <strong>사업자 정보</strong><br>
+      상호명: 제로준 &nbsp;·&nbsp; 대표자: 임지환<br>
+      사업자등록번호: 113-39-62035<br>
+      사업장 주소: 서울특별시 송파구 송이로17길 50-5
+    </div>
     <div class="contact-sub">소비자 분쟁 | 한국소비자원 1372 · 공정거래위원회 1400<br>개인정보 침해 | 개인정보보호위원회 privacy.go.kr · 국번없이 182</div>
   </div>
 </div>
@@ -623,7 +705,9 @@
       <li><a href="#en-s8">8. Service Suspension</a></li>
       <li><a href="#en-s9">9. Liability</a></li>
       <li><a href="#en-s10">10. Dispute Resolution</a></li>
-      <li><a href="#en-s11">11. Contact</a></li>
+      <li><a href="#en-s11">11. Paid Services</a></li>
+      <li><a href="#en-s12">12. Withdrawal &amp; Refund</a></li>
+      <li><a href="#en-s13">13. Contact</a></li>
     </ul>
   </div>
 </div>
@@ -793,11 +877,69 @@
     </div>
   </div>
 
-  <div class="contact-section" id="en-s11">
+  <div class="section" id="en-s11">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">Paid Services &amp; Payment</div></div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">The operator provides the following paid services via Google Play and App Store in-app purchases.</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:8px 12px;text-align:left;">Item</th>
+              <th style="padding:8px 12px;text-align:left;">Description</th>
+              <th style="padding:8px 12px;text-align:right;">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">Family Invite Ticket</td><td style="padding:8px 12px;">1 invitation for family group</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩2,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">Family Group Room Slot</td><td style="padding:8px 12px;">Add 1 family group room</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩5,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">Shop Map Effect</td><td style="padding:8px 12px;">Gold marker highlight on map</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">Priority Listing</td><td style="padding:8px 12px;">Priority display at top of cluster list</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr><td style="padding:8px 12px;">Unlimited Group Room</td><td style="padding:8px 12px;">Convert time-limited group room to permanent</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩4,900</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list" style="margin-top:16px;">
+        <li>Payments are processed through <strong>Google Play Billing</strong> or <strong>Apple In-App Purchase</strong>.</li>
+        <li>All prices include applicable taxes.</li>
+        <li>For payment inquiries, please contact the app store support or the operator's email.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="en-s12">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">Withdrawal &amp; Refund</div></div>
+    <div class="section-body">
+      <div style="background:var(--warn-bg);border-left:4px solid var(--warn-border);padding:12px 16px;border-radius:4px;margin-bottom:16px;font-size:13px;color:var(--warn-text);">
+        ⚠️ This section complies with Article 17 of the Korean Act on Consumer Protection in Electronic Commerce.
+      </div>
+      <ul class="policy-list">
+        <li>Users may request withdrawal within <strong>7 days</strong> of purchase.</li>
+        <li>Withdrawal is restricted in the following cases:
+          <ul style="margin-top:6px;margin-left:16px;">
+            <li>Digital content that has been immediately used or activated (e.g., unlimited group room converted, map effect activated)</li>
+            <li>Consumable items that have already been used and cannot be reused</li>
+          </ul>
+        </li>
+        <li>To request a refund, email <strong>yimman421@gmail.com</strong> with your purchase receipt and account email.</li>
+        <li>Refunds are processed within <strong>3 business days</strong> in accordance with Google Play or App Store refund policies.</li>
+        <li>Refund amounts are returned to the original payment method.</li>
+        <li>For consumer disputes, contact the <strong>Korea Consumer Agency (1372)</strong> or <strong>Fair Trade Commission (1400)</strong>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="en-s13">
     <h2>Service Inquiries &amp; Terms Guidance</h2>
     <p>For terms-related inquiries, account issues, or illegal activity reports, please contact us</p>
     <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
     <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I Operator · Response within 7 days</p>
+    <div class="contact-sub" style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:2;">
+      <strong>Business Information</strong><br>
+      Business Name: Zerojun &nbsp;·&nbsp; Representative: Jihwan Lim<br>
+      Business Registration No.: 113-39-62035<br>
+      Address: 50-5, Songi-ro 17-gil, Songpa-gu, Seoul, Korea
+    </div>
     <div class="contact-sub">Consumer Disputes | Korea Consumer Agency 1372 · Fair Trade Commission 1400<br>Privacy Complaints | Personal Information Protection Commission privacy.go.kr · 182</div>
   </div>
 </div>
@@ -844,7 +986,9 @@
       <li><a href="#ja-s8">8. サービス停止</a></li>
       <li><a href="#ja-s9">9. 免責事項</a></li>
       <li><a href="#ja-s10">10. 紛争解決</a></li>
-      <li><a href="#ja-s11">11. お問い合わせ</a></li>
+      <li><a href="#ja-s11">11. 有料サービス</a></li>
+      <li><a href="#ja-s12">12. 解約・返金</a></li>
+      <li><a href="#ja-s13">13. お問い合わせ</a></li>
     </ul>
   </div>
 </div>
@@ -1014,11 +1158,68 @@
     </div>
   </div>
 
-  <div class="contact-section" id="ja-s11">
+  <div class="section" id="ja-s11">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">有料サービス・決済</div></div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">運営者は以下の有料サービスをGoogle PlayおよびApp Storeのアプリ内課金にて提供しています。</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:8px 12px;text-align:left;">商品名</th>
+              <th style="padding:8px 12px;text-align:left;">説明</th>
+              <th style="padding:8px 12px;text-align:right;">価格</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">ファミリー招待チケット</td><td style="padding:8px 12px;">ファミリーグループへの招待状1枚</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩2,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">グループルーム追加スロット</td><td style="padding:8px 12px;">グループルームを1つ追加</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩5,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">ショップマップエフェクト</td><td style="padding:8px 12px;">地図上のゴールドマーカー強調</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">優先表示</td><td style="padding:8px 12px;">クラスターリスト最上位表示</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr><td style="padding:8px 12px;">無制限グループルーム</td><td style="padding:8px 12px;">期間制グループルームを永久転換</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩4,900</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list" style="margin-top:16px;">
+        <li>決済は<strong>Google Play請求</strong>または<strong>App Storeアプリ内課金</strong>にて処理されます。</li>
+        <li>表示価格には消費税が含まれる場合があります。</li>
+        <li>決済に関するお問い合わせは各ストアのサポートまたは運営者メールへご連絡ください。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="ja-s12">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">解約・返金・クーリングオフ</div></div>
+    <div class="section-body">
+      <div style="background:var(--warn-bg);border-left:4px solid var(--warn-border);padding:12px 16px;border-radius:4px;margin-bottom:16px;font-size:13px;color:var(--warn-text);">
+        ⚠️ 本条項は韓国「電子商取引等における消費者保護に関する法律」第17条に基づき作成されています。
+      </div>
+      <ul class="policy-list">
+        <li>ユーザーは購入日から<strong>7日以内</strong>であれば解約・返金を申請できます。</li>
+        <li>以下の場合は返金が制限されます。
+          <ul style="margin-top:6px;margin-left:16px;">
+            <li>即時使用・有効化されたデジタルコンテンツ（グループルーム無制限化完了、マーカーエフェクト有効化済み等）</li>
+            <li>使用済みで再利用不可能な消耗品アイテム</li>
+          </ul>
+        </li>
+        <li>返金申請は<strong>yimman421@gmail.com</strong>に購入領収書とアカウントメールアドレスを添えてご連絡ください。</li>
+        <li>返金はご連絡後<strong>3営業日以内</strong>に各ストアの返金ポリシーに従って処理されます。</li>
+        <li>返金額は元の決済手段に返還されます。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="ja-s13">
     <h2>サービスのお問い合わせおよび規約に関するご案内</h2>
     <p>規約に関するお問い合わせ、アカウントの問題、不正行為の報告は以下までご連絡ください</p>
     <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
     <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I 運営者 · 7日以内にご返答いたします</p>
+    <div class="contact-sub" style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:2;">
+      <strong>事業者情報</strong><br>
+      屋号: 제로준(Zerojun) &nbsp;·&nbsp; 代表者: 임지환(Jihwan Lim)<br>
+      事業者登録番号: 113-39-62035<br>
+      所在地: ソウル特別市 松坡区 松以路17キル 50-5
+    </div>
     <div class="contact-sub">消費者紛争 | 韓国消費者院 1372 · 公正取引委員会 1400<br>個人情報侵害 | 個人情報保護委員会 privacy.go.kr · 182</div>
   </div>
 </div>
@@ -1034,6 +1235,568 @@
 </div><!-- /ja -->
 
 
+<!-- ══════════════════════════════════════
+     简体中文 (zh)
+══════════════════════════════════════ -->
+<div data-lang="zh">
+
+<header>
+  <div class="header-inner">
+    <div class="header-badge">ROAD-I 服务条款</div>
+    <h1>透明且公平的<br><span>服务使用条款</span></h1>
+    <div class="header-meta">
+      <span>📅 施行日期: 2025年3月1日</span>
+      <span>✏️ 最后更新: 2025年3月1日</span>
+      <span>👤 运营者: Jihwan Lim</span>
+    </div>
+  </div>
+</header>
+
+<div class="toc-wrap">
+  <div class="toc-inner">
+    <div class="toc-label">目录</div>
+    <ul class="toc-list">
+      <li><a href="#zh-s1">1. 目的</a></li>
+      <li><a href="#zh-s2">2. 定义</a></li>
+      <li><a href="#zh-s3">3. 条款效力</a></li>
+      <li><a href="#zh-s4">4. 服务内容</a></li>
+      <li><a href="#zh-s5">5. 使用资格</a></li>
+      <li><a href="#zh-s6">6. 用户义务</a></li>
+      <li><a href="#zh-s7">7. 禁止行为</a></li>
+      <li><a href="#zh-s8">8. 服务中止</a></li>
+      <li><a href="#zh-s9">9. 免责事项</a></li>
+      <li><a href="#zh-s10">10. 争议解决</a></li>
+      <li><a href="#zh-s11">11. 付费服务</a></li>
+      <li><a href="#zh-s12">12. 撤回与退款</a></li>
+      <li><a href="#zh-s13">13. 联系方式</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="summary-card">
+    <div class="summary-card-title">📋 概要</div>
+    <div style="font-size:14px; color:var(--text-muted);">ROAD-I 是<strong>实时位置共享与导航</strong>服务。请查阅以下主要使用条件。</div>
+    <div class="summary-grid">
+      <div class="summary-item"><div class="summary-item-label">使用年龄</div>13岁以上</div>
+      <div class="summary-item"><div class="summary-item-label">服务内容</div>位置共享·导航·商店</div>
+      <div class="summary-item"><div class="summary-item-label">广告/销售</div>无</div>
+      <div class="summary-item"><div class="summary-item-label">管辖</div>大韩民国法院</div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s1">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">目的</div></div>
+    <div class="section-body">
+      <p>本条款旨在规定 Jihwan Lim（以下简称"运营者"）运营的<strong>ROAD-I</strong>（以下简称"服务"）的使用条件、程序，以及运营者与用户之间的权利、义务和责任事项。</p>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>本服务仅限<strong>13岁及以上</strong>用户使用。13岁以下用户须在监护人同意下方可使用。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s2">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">术语定义</div></div>
+    <div class="section-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>术语</th><th>定义</th></tr></thead>
+          <tbody>
+            <tr><td><strong>服务</strong></td><td>通过 ROAD-I 应用提供的位置共享、导航、商店连接等所有功能</td></tr>
+            <tr><td><strong>用户</strong></td><td>同意本条款并使用服务的所有人</td></tr>
+            <tr><td><strong>会员</strong></td><td>注册账户并登录的用户</td></tr>
+            <tr><td><strong>组织者（Organizer）</strong></td><td>创建家庭群组并查看位置信息的角色</td></tr>
+            <tr><td><strong>家庭成员（Member）</strong></td><td>加入群组并共享位置信息的角色</td></tr>
+            <tr><td><strong>商店（Shop）</strong></td><td>在服务内注册的门店或商家</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s3">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">条款效力及变更</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本条款在服务页面发布或应用内通知后生效。</li>
+        <li>运营者可在必要时在相关法令范围内修改条款。</li>
+        <li>条款变更时，将在变更日期<strong>7天前</strong>通过应用内通知。重大变更将提前<strong>30天</strong>告知。</li>
+        <li>如不同意变更后的条款，可停止使用服务并注销账户。</li>
+        <li>在通知后继续使用服务视为同意变更后的条款。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s4">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">服务内容</div></div>
+    <div class="section-body">
+      <p>运营者提供以下服务：</p>
+      <ul class="policy-list mt-12">
+        <li><strong>实时位置共享</strong> — 家庭或群组成员之间的 GPS 位置共享</li>
+        <li><strong>家庭群组管理</strong> — 基于邀请码的家庭连接、位置共享开/关</li>
+        <li><strong>临时群组（聚会）</strong> — 特定目的的短期群组创建及聊天</li>
+        <li><strong>导航</strong> — 通过 Naver Maps API 和 OSRM 提供路线引导</li>
+        <li><strong>商店连接</strong> — 基于位置的门店发现及促销消息接收</li>
+        <li><strong>个人地点管理</strong> — 保存和管理常去地点</li>
+      </ul>
+      <div class="callout blue mt-16">
+        <span class="callout-icon">ℹ️</span>
+        <span>服务内容可能根据运营者判断进行增加、变更或删除。重大变更将提前告知。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s5">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">使用资格及账户</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>服务面向<strong>13岁及以上</strong>的所有人开放。</li>
+        <li>通过 Google 社交登录进行会员注册。</li>
+        <li>账户仅限本人使用，不得转让或与他人共享。</li>
+        <li>使用虚假信息注册可能导致服务受限。</li>
+        <li>账户安全（密码等）由用户本人负责。</li>
+        <li>如发现账户异常，请立即联系运营者。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s6">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">用户义务</div></div>
+    <div class="section-body">
+      <p>用户在使用服务时须遵守以下事项：</p>
+      <ul class="policy-list mt-12">
+        <li>遵守相关法律法规及本条款</li>
+        <li>不得侵害运营者或第三方的权利</li>
+        <li>不得未经授权收集或使用他人个人信息（包括位置信息）</li>
+        <li>不得注册虚假信息或进行欺诈行为</li>
+        <li>不得妨碍服务的稳定运营</li>
+        <li>家庭位置共享功能须基于<strong>双方同意</strong>使用</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s7">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">禁止行为</div></div>
+    <div class="section-body">
+      <p>以下行为被禁止。违反者可能面临服务限制或法律责任。</p>
+      <ul class="policy-list mt-12">
+        <li>未经同意跟踪或收集他人位置信息</li>
+        <li>对服务系统进行未授权访问、黑客攻击或传播恶意软件</li>
+        <li>发送商业垃圾信息或进行异常批量请求</li>
+        <li>冒充他人或注册虚假群组/商店信息</li>
+        <li>通过服务进行跟踪、骚扰或诽谤行为</li>
+        <li>侵犯著作权等知识产权的行为</li>
+        <li>违反相关法律法规的所有行为</li>
+      </ul>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>违禁行为一经发现，可能在未事先通知的情况下暂停或删除账户，并可能承担相应法律责任。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s8">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">服务中止及变更</div></div>
+    <div class="section-body">
+      <p>运营者在以下情况下可临时中止或终止服务：</p>
+      <ul class="policy-list mt-12">
+        <li>服务器维护、系统升级等技术原因</li>
+        <li>自然灾害、停电、通信故障等不可抗力原因</li>
+        <li>服务运营政策变更或业务需要</li>
+      </ul>
+      <p class="mt-16">服务终止时，将至少提前<strong>30天</strong>通过应用内或电子邮件告知。不可抗力情况下，可能无法提前通知。</p>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s9">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">免责事项</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>因 GPS 信号不良或网络故障等原因导致的位置信息误差，运营者不承担责任。</li>
+        <li>因用户之间的交易或约定产生的纠纷，运营者不承担责任。</li>
+        <li>因用户提供虚假或不准确信息而造成的损失由用户自行承担。</li>
+        <li>对于免费提供的服务，责任在相关法令允许的范围内受到限制。</li>
+        <li>因第三方（Naver、Google 等）服务故障引起的问题，运营者不承担责任。</li>
+      </ul>
+      <div class="callout green mt-16">
+        <span class="callout-icon">✅</span>
+        <span>因运营者故意或重大过失给用户造成的损害，将依据相关法令承担责任。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s10">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">争议解决及准据法</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本条款依据<strong>大韩民国法律</strong>解释和适用。</li>
+        <li>与服务相关的纠纷首先由运营者与用户协商解决。</li>
+        <li>协商未果时，依据<strong>民事诉讼法</strong>由管辖法院解决。</li>
+        <li>消费者投诉可向韩国消费者院（1372）或公正交易委员会申诉。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s11">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">付费服务与支付</div></div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">运营者通过 Google Play 及 App Store 应用内购买提供以下付费服务。</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:8px 12px;text-align:left;">商品名称</th>
+              <th style="padding:8px 12px;text-align:left;">说明</th>
+              <th style="padding:8px 12px;text-align:right;">价格</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">家庭邀请券</td><td style="padding:8px 12px;">家庭群组邀请函1张</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩2,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">家庭群组额外名额</td><td style="padding:8px 12px;">新增1个家庭群组</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩5,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">商店地图特效</td><td style="padding:8px 12px;">地图金色标记强调效果</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">优先展示</td><td style="padding:8px 12px;">聚合列表最顶端优先显示</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr><td style="padding:8px 12px;">无限群组房间券</td><td style="padding:8px 12px;">将限期群组房间转为永久</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩4,900</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list" style="margin-top:16px;">
+        <li>支付通过<strong>Google Play 结算</strong>或<strong>App Store 应用内购买</strong>处理。</li>
+        <li>所有价格含税。</li>
+        <li>支付相关咨询请联系各应用商店客服或运营者邮箱。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zh-s12">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">撤回购买与退款</div></div>
+    <div class="section-body">
+      <div style="background:var(--warn-bg);border-left:4px solid var(--warn-border);padding:12px 16px;border-radius:4px;margin-bottom:16px;font-size:13px;color:var(--warn-text);">
+        ⚠️ 本条款依据韩国《电子商务消费者保护法》第17条制定。
+      </div>
+      <ul class="policy-list">
+        <li>用户可在购买之日起<strong>7日内</strong>申请撤回购买。</li>
+        <li>以下情况不予退款：
+          <ul style="margin-top:6px;margin-left:16px;">
+            <li>已立即使用或激活的数字内容（如：群组房间无限转换完成、标记特效已激活等）</li>
+            <li>已使用且无法重复使用的消耗品</li>
+          </ul>
+        </li>
+        <li>退款申请请发送邮件至<strong>yimman421@gmail.com</strong>，并附上购买收据及账户邮箱。</li>
+        <li>退款将在收到申请后<strong>3个工作日内</strong>按照各应用商店退款政策处理。</li>
+        <li>退款金额将退回原支付方式。</li>
+        <li>消费者纠纷可向<strong>韩国消费者院(1372)</strong>或<strong>公正交易委员会(1400)</strong>投诉。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="zh-s13">
+    <h2>服务咨询及条款说明</h2>
+    <p>如有条款相关咨询、账户问题或违规行为举报，请联系我们</p>
+    <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
+    <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I 运营者 · 7日内回复</p>
+    <div class="contact-sub" style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:2;">
+      <strong>经营者信息</strong><br>
+      商号: 제로준(Zerojun) &nbsp;·&nbsp; 代表人: 임지환(Jihwan Lim)<br>
+      营业执照号: 113-39-62035<br>
+      地址: 韩国首尔特别市 松坡区 松以路17街 50-5
+    </div>
+    <div class="contact-sub">消费者纠纷 | 韩国消费者院 1372 · 公正交易委员会 1400<br>个人信息侵害 | 个人信息保护委员会 privacy.go.kr · 182</div>
+  </div>
+</div>
+
+<footer>
+  <p><strong>ROAD-I</strong> &nbsp;·&nbsp; 运营者: Jihwan Lim &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">隐私政策</a> &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/term">服务条款</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
+</footer>
+
+</div><!-- /zh -->
+
+
+<!-- ══════════════════════════════════════
+     繁體中文 (zh-TW)
+══════════════════════════════════════ -->
+<div data-lang="zh-TW">
+
+<header>
+  <div class="header-inner">
+    <div class="header-badge">ROAD-I 服務條款</div>
+    <h1>透明且公平的<br><span>服務使用條款</span></h1>
+    <div class="header-meta">
+      <span>📅 施行日期: 2025年3月1日</span>
+      <span>✏️ 最後更新: 2025年3月1日</span>
+      <span>👤 營運者: Jihwan Lim</span>
+    </div>
+  </div>
+</header>
+
+<div class="toc-wrap">
+  <div class="toc-inner">
+    <div class="toc-label">目錄</div>
+    <ul class="toc-list">
+      <li><a href="#zhtw-s1">1. 目的</a></li>
+      <li><a href="#zhtw-s2">2. 定義</a></li>
+      <li><a href="#zhtw-s3">3. 條款效力</a></li>
+      <li><a href="#zhtw-s4">4. 服務內容</a></li>
+      <li><a href="#zhtw-s5">5. 使用資格</a></li>
+      <li><a href="#zhtw-s6">6. 用戶義務</a></li>
+      <li><a href="#zhtw-s7">7. 禁止行為</a></li>
+      <li><a href="#zhtw-s8">8. 服務中止</a></li>
+      <li><a href="#zhtw-s9">9. 免責事項</a></li>
+      <li><a href="#zhtw-s10">10. 爭議解決</a></li>
+      <li><a href="#zhtw-s11">11. 付費服務</a></li>
+      <li><a href="#zhtw-s12">12. 撤回與退款</a></li>
+      <li><a href="#zhtw-s13">13. 聯絡方式</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="summary-card">
+    <div class="summary-card-title">📋 概要</div>
+    <div style="font-size:14px; color:var(--text-muted);">ROAD-I 是<strong>即時位置共享與導航</strong>服務。請查閱以下主要使用條件。</div>
+    <div class="summary-grid">
+      <div class="summary-item"><div class="summary-item-label">使用年齡</div>13歲以上</div>
+      <div class="summary-item"><div class="summary-item-label">服務內容</div>位置共享·導航·商店</div>
+      <div class="summary-item"><div class="summary-item-label">廣告/銷售</div>無</div>
+      <div class="summary-item"><div class="summary-item-label">管轄</div>大韓民國法院</div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s1">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">目的</div></div>
+    <div class="section-body">
+      <p>本條款旨在規定 Jihwan Lim（以下簡稱「營運者」）營運的<strong>ROAD-I</strong>（以下簡稱「服務」）的使用條件、程序，以及營運者與用戶之間的權利、義務和責任事項。</p>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>本服務僅限<strong>13歲及以上</strong>用戶使用。13歲以下用戶須在監護人同意下方可使用。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s2">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">術語定義</div></div>
+    <div class="section-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>術語</th><th>定義</th></tr></thead>
+          <tbody>
+            <tr><td><strong>服務</strong></td><td>透過 ROAD-I 應用提供的位置共享、導航、商店連接等所有功能</td></tr>
+            <tr><td><strong>用戶</strong></td><td>同意本條款並使用服務的所有人</td></tr>
+            <tr><td><strong>會員</strong></td><td>註冊帳戶並登入的用戶</td></tr>
+            <tr><td><strong>組織者（Organizer）</strong></td><td>建立家庭群組並查看位置資訊的角色</td></tr>
+            <tr><td><strong>家庭成員（Member）</strong></td><td>加入群組並共享位置資訊的角色</td></tr>
+            <tr><td><strong>商店（Shop）</strong></td><td>在服務內註冊的門市或商家</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s3">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">條款效力及變更</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本條款在服務頁面發布或應用內通知後生效。</li>
+        <li>營運者可在必要時在相關法令範圍內修改條款。</li>
+        <li>條款變更時，將在變更日期<strong>7天前</strong>透過應用內通知。重大變更將提前<strong>30天</strong>告知。</li>
+        <li>如不同意變更後的條款，可停止使用服務並登出帳戶。</li>
+        <li>在通知後繼續使用服務視為同意變更後的條款。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s4">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">服務內容</div></div>
+    <div class="section-body">
+      <p>營運者提供以下服務：</p>
+      <ul class="policy-list mt-12">
+        <li><strong>即時位置共享</strong> — 家庭或群組成員之間的 GPS 位置共享</li>
+        <li><strong>家庭群組管理</strong> — 基於邀請碼的家庭連接、位置共享開/關</li>
+        <li><strong>臨時群組（聚會）</strong> — 特定目的的短期群組建立及聊天</li>
+        <li><strong>導航</strong> — 透過 Naver Maps API 和 OSRM 提供路線引導</li>
+        <li><strong>商店連接</strong> — 基於位置的門市發現及促銷訊息接收</li>
+        <li><strong>個人地點管理</strong> — 儲存和管理常去地點</li>
+      </ul>
+      <div class="callout blue mt-16">
+        <span class="callout-icon">ℹ️</span>
+        <span>服務內容可能根據營運者判斷進行增加、變更或刪除。重大變更將提前告知。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s5">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">使用資格及帳戶</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>服務面向<strong>13歲及以上</strong>的所有人開放。</li>
+        <li>透過 Google 社交登入進行會員註冊。</li>
+        <li>帳戶僅限本人使用，不得轉讓或與他人共享。</li>
+        <li>使用虛假資訊註冊可能導致服務受限。</li>
+        <li>帳戶安全（密碼等）由用戶本人負責。</li>
+        <li>如發現帳戶異常，請立即聯絡營運者。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s6">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">用戶義務</div></div>
+    <div class="section-body">
+      <p>用戶在使用服務時須遵守以下事項：</p>
+      <ul class="policy-list mt-12">
+        <li>遵守相關法律法規及本條款</li>
+        <li>不得侵害營運者或第三方的權利</li>
+        <li>不得未經授權收集或使用他人個人資訊（包括位置資訊）</li>
+        <li>不得註冊虛假資訊或進行欺詐行為</li>
+        <li>不得妨礙服務的穩定營運</li>
+        <li>家庭位置共享功能須基於<strong>雙方同意</strong>使用</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s7">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">禁止行為</div></div>
+    <div class="section-body">
+      <p>以下行為被禁止。違反者可能面臨服務限制或法律責任。</p>
+      <ul class="policy-list mt-12">
+        <li>未經同意跟蹤或收集他人位置資訊</li>
+        <li>對服務系統進行未授權存取、駭客攻擊或傳播惡意軟體</li>
+        <li>發送商業垃圾訊息或進行異常批量請求</li>
+        <li>冒充他人或註冊虛假群組/商店資訊</li>
+        <li>透過服務進行跟蹤、騷擾或誹謗行為</li>
+        <li>侵犯著作權等智慧財產權的行為</li>
+        <li>違反相關法律法規的所有行為</li>
+      </ul>
+      <div class="callout yellow mt-16">
+        <span class="callout-icon">⚠️</span>
+        <span>違禁行為一經發現，可能在未事先通知的情況下暫停或刪除帳戶，並可能承擔相應法律責任。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s8">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">服務中止及變更</div></div>
+    <div class="section-body">
+      <p>營運者在以下情況下可臨時中止或終止服務：</p>
+      <ul class="policy-list mt-12">
+        <li>伺服器維護、系統升級等技術原因</li>
+        <li>自然災害、停電、通訊故障等不可抗力原因</li>
+        <li>服務營運政策變更或業務需要</li>
+      </ul>
+      <p class="mt-16">服務終止時，將至少提前<strong>30天</strong>透過應用內或電子郵件告知。不可抗力情況下，可能無法提前通知。</p>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s9">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">免責事項</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>因 GPS 信號不良或網路故障等原因導致的位置資訊誤差，營運者不承擔責任。</li>
+        <li>因用戶之間的交易或約定產生的糾紛，營運者不承擔責任。</li>
+        <li>因用戶提供虛假或不準確資訊而造成的損失由用戶自行承擔。</li>
+        <li>對於免費提供的服務，責任在相關法令允許的範圍內受到限制。</li>
+        <li>因第三方（Naver、Google 等）服務故障引起的問題，營運者不承擔責任。</li>
+      </ul>
+      <div class="callout green mt-16">
+        <span class="callout-icon">✅</span>
+        <span>因營運者故意或重大過失給用戶造成的損害，將依據相關法令承擔責任。</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s10">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">爭議解決及準據法</div></div>
+    <div class="section-body">
+      <ul class="policy-list">
+        <li>本條款依據<strong>大韓民國法律</strong>解釋和適用。</li>
+        <li>與服務相關的糾紛首先由營運者與用戶協商解決。</li>
+        <li>協商未果時，依據<strong>民事訴訟法</strong>由管轄法院解決。</li>
+        <li>消費者投訴可向韓國消費者院（1372）或公正交易委員會申訴。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s11">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">付費服務與付款</div></div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">營運者透過 Google Play 及 App Store 應用程式內購買提供以下付費服務。</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:8px 12px;text-align:left;">商品名稱</th>
+              <th style="padding:8px 12px;text-align:left;">說明</th>
+              <th style="padding:8px 12px;text-align:right;">價格</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">家庭邀請券</td><td style="padding:8px 12px;">家庭群組邀請函1張</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩2,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">家庭群組額外名額</td><td style="padding:8px 12px;">新增1個家庭群組</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩5,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">商店地圖特效</td><td style="padding:8px 12px;">地圖金色標記強調效果</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 12px;">優先展示</td><td style="padding:8px 12px;">群集清單最頂端優先顯示</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩3,900</td></tr>
+            <tr><td style="padding:8px 12px;">無限群組房間券</td><td style="padding:8px 12px;">將限期群組房間轉為永久</td><td style="padding:8px 12px;text-align:right;font-variant-numeric:tabular-nums;">₩4,900</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list" style="margin-top:16px;">
+        <li>付款透過<strong>Google Play 結帳</strong>或<strong>App Store 應用程式內購買</strong>處理。</li>
+        <li>所有價格含稅。</li>
+        <li>付款相關諮詢請聯絡各應用程式商店客服或營運者信箱。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section" id="zhtw-s12">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">撤回購買與退款</div></div>
+    <div class="section-body">
+      <div style="background:var(--warn-bg);border-left:4px solid var(--warn-border);padding:12px 16px;border-radius:4px;margin-bottom:16px;font-size:13px;color:var(--warn-text);">
+        ⚠️ 本條款依據韓國《電子商務消費者保護法》第17條制定。
+      </div>
+      <ul class="policy-list">
+        <li>使用者可在購買之日起<strong>7日內</strong>申請撤回購買。</li>
+        <li>以下情況不予退款：
+          <ul style="margin-top:6px;margin-left:16px;">
+            <li>已立即使用或啟用的數位內容（如：群組房間無限轉換完成、標記特效已啟用等）</li>
+            <li>已使用且無法重複使用的消耗品</li>
+          </ul>
+        </li>
+        <li>退款申請請發送郵件至<strong>yimman421@gmail.com</strong>，並附上購買收據及帳戶郵箱。</li>
+        <li>退款將在收到申請後<strong>3個工作日內</strong>依照各應用程式商店退款政策處理。</li>
+        <li>退款金額將退回原付款方式。</li>
+        <li>消費者糾紛可向<strong>韓國消費者院(1372)</strong>或<strong>公平交易委員會(1400)</strong>申訴。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-section" id="zhtw-s13">
+    <h2>服務諮詢及條款說明</h2>
+    <p>如有條款相關諮詢、帳戶問題或違規行為舉報，請聯絡我們</p>
+    <a class="contact-email" href="mailto:yimman421@gmail.com">yimman421@gmail.com</a>
+    <p class="mt-12" style="font-size:13px; opacity:.65;">Jihwan Lim · ROAD-I 營運者 · 7日內回覆</p>
+    <div class="contact-sub" style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:2;">
+      <strong>經營者資訊</strong><br>
+      商號: 제로준(Zerojun) &nbsp;·&nbsp; 代表人: 임지환(Jihwan Lim)<br>
+      統一編號: 113-39-62035<br>
+      地址: 韓國首爾特別市 松坡區 松以路17街 50-5
+    </div>
+    <div class="contact-sub">消費者糾紛 | 韓國消費者院 1372 · 公正交易委員會 1400<br>個人資訊侵害 | 個人資訊保護委員會 privacy.go.kr · 182</div>
+  </div>
+</div>
+
+<footer>
+  <p><strong>ROAD-I</strong> &nbsp;·&nbsp; 營運者: Jihwan Lim &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/privacy">隱私政策</a> &nbsp;·&nbsp;
+    <a href="https://yimman421.github.io/term">服務條款</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 ROAD-I. All rights reserved.</p>
+</footer>
+
+</div><!-- /zh-TW -->
+
+
 <script>
   const allLangDivs = document.querySelectorAll('[data-lang]');
   const allLangBtns = document.querySelectorAll('.lang-btn');
@@ -1044,7 +1807,7 @@
       el.classList.toggle('active', el.getAttribute('data-lang') === lang);
     });
     allLangBtns.forEach(btn => {
-      const map = { ko: '한국어', en: 'English', ja: '日本語' };
+      const map = { ko: '한국어', en: 'English', ja: '日本語', zh: '中文(简)', 'zh-TW': '中文(繁)' };
       btn.classList.toggle('active', btn.textContent.trim() === map[lang]);
     });
     const url = new URL(window.location);
@@ -1054,7 +1817,7 @@
 
   (function () {
     const p = new URLSearchParams(window.location.search).get('lang');
-    if (p === 'en' || p === 'ja') setLang(p);
+    if (p === 'en' || p === 'ja' || p === 'zh' || p === 'zh-TW') setLang(p);
   })();
 </script>
 </body>
